@@ -1,0 +1,16 @@
+# React Frontend Dependencies
+# Run this command to install everything:
+# npm install
+
+# If starting from scratch run:
+# npx create-react-app frontend --template typescript
+# cd frontend
+# npm install axios
+# npm install -D tailwindcss postcss autoprefixer
+# npx tailwindcss init -p
+
+# Required npm packages:
+axios
+tailwindcss
+postcss
+autoprefixer
